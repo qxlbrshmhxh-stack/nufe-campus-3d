@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terrain and Route Explorer | NUFE Campus 3D</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script>
+  <script type="module" src="./viewer.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Terrain and Route Explorer</h1>
+      <p>Run the campus routing algorithm on a synthetic terrain grid.</p>
+    </header>
+    <section aria-label="Interactive terrain and route">
+      <div class="controls">
+        <label>Destination <select id="destination" disabled></select></label>
+        <button id="overview" disabled>Oblique view</button>
+        <button id="plan" disabled>Plan view</button>
+      </div>
+      <canvas id="scene" aria-label="3D plot of the synthetic terrain, buildings and route"></canvas>
+      <div class="caption">
+        <output id="status" aria-live="polite">Loading the example…</output>
+        <span>Drag to orbit · Scroll to zoom</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

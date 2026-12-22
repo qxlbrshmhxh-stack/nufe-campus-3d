@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" role="img" aria-labelledby="title desc">
+  <title id="title">NUFE Campus 3D reconstruction workflow</title>
+  <desc id="desc">GIS and evidence inform a local Blender scene, packed web assets, an interactive viewer and iterative visual and route checks.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#38736b"/></marker>
+  </defs>
+  <rect width="1000" height="356" rx="18" fill="#f4f5ee"/>
+  <g font-family="system-ui, sans-serif" fill="#213b36">
+    <text x="38" y="47" font-size="26" font-weight="700">From spatial evidence to an interactive campus</text>
+    <g fill="#fffdf6" stroke="#aebfb4">
+      <rect x="38" y="77" width="202" height="134" rx="12"/>
+      <rect x="280" y="77" width="202" height="134" rx="12"/>
+      <rect x="522" y="77" width="202" height="134" rx="12"/>
+      <rect x="764" y="77" width="198" height="134" rx="12"/>
+      <rect x="280" y="251" width="682" height="70" rx="12"/>
+    </g>
+    <g font-size="16" font-weight="700">
+      <text x="53" y="108">Spatial inputs</text><text x="295" y="108">Local scene authoring</text>
+      <text x="537" y="108">Scene preparation</text><text x="779" y="108">Web visualisation</text>
+      <text x="298" y="277">Iterative checks</text>
+    </g>
+    <g font-size="14">
+      <text x="53" y="136">Projected GIS &amp; OSM</text><text x="53" y="160">DEM &amp; registered basemap</text><text x="53" y="184">Aerial and ground reference</text>
+      <text x="295" y="136">UTM origin subtraction</text><text x="295" y="160">Blender terrain &amp; buildings</text><text x="295" y="184">Road grades &amp; landscaping</text>
+      <text x="537" y="136">Packed geometry &amp; assets</text><text x="537" y="160">Height &amp; surface grids</text><text x="537" y="184">Destination metadata</text>
+      <text x="779" y="136">Three.js / WebGL</text><text x="779" y="160">Camera, map &amp; movement</text><text x="779" y="184">Weighted grid routing</text>
+      <text x="298" y="302">Overlay review · Photographic comparison · Movement checks · Frame-time sampling</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#38736b" stroke-width="2.3" marker-end="url(#arrow)">
+    <path d="M246 144h26"/><path d="M488 144h26"/><path d="M730 144h26"/>
+    <path d="M865 216v28"/><path d="M378 244v-26"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "nufe-campus-3d-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node examples/serve.mjs",
+    "test": "node --test examples/spatial.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "three": "0.180.0" }
+}

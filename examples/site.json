@@ -1,0 +1,17 @@
+{
+  "label": "Synthetic terrain and routing fixture",
+  "origin": [680000, 3550000],
+  "grid": { "west": 0, "north": 35, "width": 88, "height": 72, "scale": 2 },
+  "start": [680004, 3550006],
+  "stops": {
+    "Upper terrace": [680037, 3550028],
+    "East walkway": [680039, 3550008],
+    "North path": [680009, 3550029]
+  },
+  "buildings": [
+    { "centre": [680015, 3550025], "size": [10, 7, 7], "colour": "#c8b39a" },
+    { "centre": [680030, 3550010], "size": [10, 8, 5], "colour": "#bca88f" },
+    { "centre": [680032, 3550025], "size": [4, 5, 4], "colour": "#cab7a0" }
+  ],
+  "barrier": [19, 10, 22, 27]
+}
