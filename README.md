@@ -50,7 +50,7 @@ The viewer decodes packed geometry and reads a local height grid, surface classe
 | [Central crossing](docs/images/central-crossing.jpg) | Road and footway continuity at a bridge approach, including paving, crossing alignment and planting. |
 | [Swan Lake](docs/images/swan-lake.jpg) | A pedestrian-scale view of the bank, path, water and building edges, with the original navigation interface. |
 
-The images are archived runtime captures from the sealed campus scene. Reference photographs and composites containing them are excluded. The release includes [historical verification results](docs/verification.md), including the device-specific performance numbers and their scope.
+The images are archived exterior captures from the sealed campus scene. In the library, administration and Swan Lake views, the minimap is drawn from the scene's own surface grid. The oblique and central-crossing views show the scene with the interface hidden. I took the on-site campus reference photographs, including those used for façades, roads, landscaping and paving. Campus reconstruction drew in part on map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License. The [capture provenance notes](docs/capture-provenance.md) distinguish source references, runtime materials and visible content. The [historical verification results](docs/verification.md) describe the prior tests and their device-specific scope.
 
 ## Installation and reproduction
 

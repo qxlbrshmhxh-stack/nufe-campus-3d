@@ -10,10 +10,12 @@ Z30F / 4281, sealed on 18 December 2026, is the reference environment build. Its
 | OpenStreetMap | Geographic road input and supplementary building and green-space reference | Raw road and processed UTM `.prj` files, OSM extract metadata, OSM road network report |
 | Elevation raster | Regional relief and initial terrain reference | Projected and clipped DEM GeoTIFFs and 30 m world files, ground-height and terrain-interface reports |
 | Georeferenced basemap | Independent visual overlay of digitised footprints and water edges | GeoTIFF/world-file pair and georeferencing QA report |
-| Campus aerial and on-site photographs | Visual interpretation of placement, massing, façade details, crossings and site relationships | Indexed references, annotated site-review records and rendered comparison captures |
+| Campus aerial and on-site photographs | Aerial references supported layout comparisons. The author photographed the campus buildings, roads, landscape and surfaces on site for visual interpretation or documented material preparation. | Indexed references, annotated site-review records, material-source records and rendered comparison captures |
 | Modelled and procedural assets | Explicit representation of structure, materials, vegetation and other elements | Combined Blender baseline, building revision notes, scene-preparation scripts and web scene modules |
 
-The OSM project inputs are credited to [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). An archived overlay identifies Esri and imagery providers in its map attribution. Redistribution terms for that raster and the individual reference photographs were not established. The archive identifies the coarse terrain as ASTER, but a complete upstream product, tile and vertical-datum record was unavailable.
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License. An archived overlay identifies Esri and imagery providers in its map attribution. The raster was used for comparison and its redistribution terms remain unverified. The archive identifies the coarse terrain as ASTER, with its exact product release, tile and vertical-datum record unconfirmed. The [capture provenance notes](capture-provenance.md) record the author's separate statement about the on-site photos and its corroboration for the library paver input.
+
+The archived Esri overlay was documented as a visual cross-check. The exterior captures use the Z30F renderer, and its minimap draws from the surface-class grid. The viewer's separate photo panel is outside the five capture frames. See [capture provenance](capture-provenance.md) for the distinction between modelling inputs, runtime assets and visible image content.
 
 ## Horizontal and vertical conventions
 

@@ -13,7 +13,7 @@
 | `docs/images/swan-lake.jpg` | Z30F runtime capture, `seal30-stop5.jpg`. |
 | `docs/images/workflow.svg` | Diagram based on the archived GIS, modelling, web preparation and QA evidence. |
 
-The exterior screenshots are flattened records of the project's renderer. They expose no portable geometry, textures, floor plans, basemap tiles, raw photo pixels or site reference image metadata. Third-party packages are installed from their source distribution. The repository includes no new project licence.
+The five exterior screenshots are the unchanged, flattened Z30F render captures. The three navigational overlays use the project's own surface grid. The [capture provenance notes](capture-provenance.md) document the self-shot reference photographs and the verification of procedural foliage and photo-derived road materials. Third-party packages are installed from their source distributions. The repository includes no new project licence.
 
 ## Exclusions
 
